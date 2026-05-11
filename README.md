@@ -29,6 +29,8 @@
 - **[Crop Shop N GO](https://github.com/SyphxN/Crop-Shop-N-GO)** – Shop for items using a reverse image search mobile app (Java).  
 - **[Decluttr](https://github.com/LarryWg/Decluttr)** – Chrome Extension for email management, AI summaries, and productivity tools (JavaScript).  
 - **[Stock Prediction](https://github.com/sidharthsajan/stock-prediction)** – S&P 500 stock price prediction using Python, scikit-learn, and yfinance API.  
+- **[Trading Bias Detector](https://github.com/sidharthsajan/trading-bias-detector)** – AI-powered trading psychology analysis platform with behavioral bias detection, portfolio optimization insights, and an AI trading coach experience built for the SESA x National Bank Hackathon.  
+- **[AutoReach](https://github.com/Aaryan-Biradar/AutoReach)** – AI voice agent platform that automates nonprofit outreach calls and follow-up workflows using Vapi, FastAPI, Railtracks, and ChromaDB RAG pipelines; built for the 2026 GenAI Genesis Hackathon, Canada’s largest AI hackathon.
 
 - Exploring AI/ML solutions, software engineering best practices, and cloud-based platforms.
 

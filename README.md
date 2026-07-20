@@ -25,7 +25,7 @@
 
 ## 💡 Current Projects / Focus
 
-- **[cuRiding-pi](https://github.com/akramboussanni/cuRiding-pi)** – E-scooter safety dashcam for Raspberry Pi 5 + QNX 8 featuring TFLite object detection, OpenCV traffic-light checks, and OLED & buzzer alerts. *Won the People's Choice Award at cuHacking 7.* 🏅
+- **[cuRiding-pi](https://github.com/sidharthsajan/cuRiding-pi)** – E-scooter safety dashcam for Raspberry Pi 5 + QNX 8 featuring TFLite object detection, OpenCV traffic-light checks, and OLED & buzzer alerts. *Won the People's Choice Award at cuHacking 7.* 🏅
 -  **[Decluttr](https://github.com/LarryWg/Decluttr)** – Chrome Extension for email management, AI summaries, and productivity tools (JavaScript). *Winner Best Life Hack and Best Overall Project at Dev.0 SCESoc Hackathon.* 🏆*Winner Best Life Hack and Best Overall Project at Dev.0 SCESoc Hackathon.* 🏆
 - **[Stock Prediction](https://github.com/sidharthsajan/stock-prediction)** – S&P 500 stock price prediction using Python, scikit-learn, and yfinance API.  
 - **[Trading Bias Detector](https://github.com/sidharthsajan/trading-bias-detector)** – AI-powered trading psychology analysis platform with behavioral bias detection, portfolio optimization insights, and an AI trading coach experience built for the SESA x National Bank Hackathon.  
